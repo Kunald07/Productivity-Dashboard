@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./assets/svgs/fav.png"
+      type="image/x-icon"
+    />
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main">
+      <section class="sidebar">
+        <h1>Productivity Dashboard</h1>
+        <div class="btn-div">
+          <button class="btn" id="0">To do List</button>
+          <button class="btn" id="1">Daily Planner</button>
+          <button class="btn" id="2">Motivational Quotes</button>
+          <button class="btn" id="3">Pomodoro</button>
+          <button class="btn" id="4">Daily Goals</button>
+        </div>
+      </section>
+      <section class="feature">
+        <section class="allElems">
+          <div class="header">
+            <div class="header-1">
+              <h1>1:00 pm</h1>
+              <h2>Saturday</h2>
+            </div>
+            <div class="header-2">
+              <h2>20 °C</h2>
+              <h3>Pune</h3>
+              <h4>-- --- ----</h4>
+            </div>
+          </div>
+          <div class="all-feature">
+            <div class="todo elem" id="0">
+              <img
+                src="https://i.pinimg.com/736x/e3/f6/95/e3f695d7897f625699e4a0999b4eecb4.jpg"
+                alt=""
+              />
+              <h2>To do List</h2>
+            </div>
+            <div class="daily elem" id="1">
+              <img
+                src="https://i.pinimg.com/736x/5d/ca/62/5dca628b079d134eb6c90c1d2f99bd90.jpg"
+                alt=""
+              />
+              <h2>Daily Planner</h2>
+            </div>
+            <div class="moti elem" id="2">
+              <img
+                src="https://img.freepik.com/premium-photo/3d-happy-boy-jumping-mid-air-excited-expression-wearing-sp-render-white-bg-isolated_655090-896326.jpg"
+                alt=""
+              />
+              <h2>Motivational Quotes</h2>
+            </div>
+            <div class="pomo elem" id="3">
+              <img
+                src="https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/d9/d7/05/d9d705c9-56a5-5167-73f5-1ebe1c242f94/source/512x512bb.jpg"
+                alt=""
+              />
+              <h2>Pomodoro</h2>
+            </div>
+            <div class="goals elem" id="4">
+              <img
+                src="https://img.freepik.com/premium-photo/goal-achievement-ambition-aiming-growth-success-dartboard-arrow-light-blue-background-3d-rendering-illustration_20693-808.jpg"
+                alt=""
+              />
+              <h2>Daily Goals</h2>
+            </div>
+          </div>
+        </section>
+        <section class="fullElem todo-list-fullpage">
+          <button class="back" id="0">
+            <img width="40" src="./assets/svgs/back.svg" alt="" />
+          </button>
+          <h2>Your Personalised Task List</h2>
+          <div class="todo-container">
+            <div class="addtask">
+              <form>
+                <input type="text" placeholder="Enter task" />
+                <textarea
+                  placeholder="Enter details"
+                  name=""
+                  id=""
+                  cols="30"
+                  rows="10"
+                ></textarea>
+                <div class="check">
+                  <input type="checkbox" id="check" />
+                  <label for="check">IMP!</label>
+                </div>
+                <button>Add task</button>
+              </form>
+            </div>
+            <div class="alltask"></div>
+          </div>
+        </section>
+        <section class="fullElem daily-planner-fullpage">
+          <button class="back" id="1">
+            <img width="40" src="./assets/svgs/back.svg" alt="" />
+          </button>
+          <h2>Plan a day to be more Productive</h2>
+
+          <div class="day-planner"></div>
+        </section>
+        <section class="fullElem Motivational-fullpage">
+          <button class="back" id="2">
+            <img width="40" src="./assets/svgs/back.svg" alt="" />
+          </button>
+          <div class="movitation-container">
+            <div class="motivation-wrapper">
+              <div class="moti-1">
+                <img width="92" src="./assets/svgs/quote.svg" alt="" />
+                <h2>Quote of the Day</h2>
+              </div>
+              <div class="moti-2">
+                <h1>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Dignissimos hic reprehenderit quae voluptatem quidem eveniet!
+                </h1>
+              </div>
+              <div class="moti-3">
+                <h4>- Kunal Deshmukh</h4>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="fullElem Pomodoro-fullpage">
+          <button class="back" id="3">
+            <img width="40" src="./assets/svgs/back.svg" alt="" />
+          </button>
+          <h2>Study with Me!</h2>
+          <h4 class="session">session</h4>
+          <div class="timer-wrapper">
+            <div class="pomo-timer">
+              <p>25:00</p>
+              <button class="start">Start</button>
+              <button class="pause">Pause</button>
+              <button class="reset">Reset</button>
+            </div>
+          </div>
+        </section>
+        <section class="fullElem daily-goals-fullpage">
+          <button class="back" id="4">
+            <img width="40" src="./assets/svgs/back.svg" alt="" />
+          </button>
+          <h2>Daily Goals Page</h2>
+        </section>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
